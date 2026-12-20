@@ -1,0 +1,11 @@
+{
+  // AVA remote relay: passes the companion app's connection to the desktop app
+  // when they're not on the same network. Deploy with the button in the README.
+  "name": "ava-remote-relay",
+  "main": "src/index.js",
+  "compatibility_date": "2025-06-01",
+  "durable_objects": {
+    "bindings": [{ "name": "ROOMS", "class_name": "Room" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }]
+}
